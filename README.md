@@ -140,9 +140,17 @@ An interactive platform designed to help users understand the Indian election pr
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=nord&font=Fira+Code" width="65%" />
+<a href="https://leetcode.com/u/24A31A05EJ/">
+<img src="https://leetcard.jacoblin.cool/24A31A05EJ?theme=nord&font=Fira+Code" width="65%" alt="LeetCode Statistics"/>
+</a>
+
+<br/><br/>
+
+[![LeetCode Profile](https://img.shields.io/badge/LeetCode-View%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/24A31A05EJ/)
 
 </div>
+
+<br/>
 
 ## 🤝 Connect With Me
 
