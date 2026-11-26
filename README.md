@@ -106,31 +106,22 @@ An interactive platform designed to help users understand the Indian election pr
 
 <br/>
 
-## 📊 GitHub Stats
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=24A31A05EJ&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9" height="165"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=24A31A05EJ&show_icons=true&theme=nord&hide_border=true&bg_color=2E3440&title_color=7DD3FC&icon_color=7DD3FC&text_color=D8DEE9&rank_icon=github" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=24A31A05EJ&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9" height="165"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=24A31A05EJ&layout=compact&theme=nord&hide_border=true&bg_color=2E3440&title_color=7DD3FC&text_color=D8DEE9" />
 
-</div>
+<br/><br/>
 
-<div align="center">
+<img width="65%" src="https://streak-stats.demolab.com?user=24A31A05EJ&theme=nord&hide_border=true&background=2E3440&ring=7DD3FC&fire=7DD3FC&currStreakLabel=7DD3FC&sideLabels=D8DEE9&dates=88C0D0" />
 
-<img src="https://streak-stats.demolab.com?user=24A31A05EJ&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" />
+<br/><br/>
 
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=24A31A05EJ&theme=nord&no-frame=true&no-bg=true&margin-w=8&margin-h=8" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=24A31A05EJ&theme=nord&color=7dd3fc&line=7dd3fc&point=ffffff&hide_border=true" width="100%"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=24A31A05EJ&bg_color=2E3440&color=7DD3FC&line=7DD3FC&point=FFFFFF&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Activity" />
 
 </div>
 
@@ -146,11 +137,14 @@ An interactive platform designed to help users understand the Indian election pr
 
 <br/><br/>
 
-[![LeetCode Profile](https://img.shields.io/badge/LeetCode-View%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/24A31A05EJ/)
+<a href="https://leetcode.com/u/24A31A05EJ/">
+<img src="https://img.shields.io/badge/LeetCode-View%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
 
 </div>
 
 <br/>
+
 
 ## 🤝 Connect With Me
 
