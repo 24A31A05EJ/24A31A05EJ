@@ -121,7 +121,6 @@ An interactive platform designed to help users understand the Indian election pr
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=24A31A05EJ&bg_color=2E3440&color=7DD3FC&line=7DD3FC&point=FFFFFF&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Activity" />
 
 </div>
 
